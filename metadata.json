@@ -1,0 +1,5 @@
+{
+  "name": "ColorLab- Prof Rafael Alves",
+  "description": "An advanced image editor that combines classic editing tools with the power of Gemini AI for deep, prompt-based modifications. Upload, adjust brightness, contrast, and saturation, or use AI to transform your images, then download your creations.",
+  "requestFramePermissions": []
+}
