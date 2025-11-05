@@ -1,41 +1,80 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>ColorLab- Prof Rafael Alves</title>
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script>
-      tailwind.config = {
-        theme: {
-          extend: {
-            colors: {
-              'gray-900': '#111827',
-              'gray-800': '#1f2937',
-              'gray-700': '#374151',
-              'gray-400': '#9ca3af',
-              'gray-300': '#d1d5db',
-              'indigo-500': '#6366f1',
-              'indigo-600': '#4f46e5',
-            }
-          }
-        }
-      }
-    </script>
-  <script type="importmap">
-{
-  "imports": {
-    "react/": "https://aistudiocdn.com/react@^19.2.0/",
-    "react": "https://aistudiocdn.com/react@^19.2.0",
-    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.22.0",
-    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/"
-  }
-}
-</script>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ColorLab</title>
+    <link rel="stylesheet" href="style.css">
 </head>
-  <body class="bg-gray-900 text-gray-300">
-    <div id="root"></div>
-    <script type="module" src="/index.tsx"></script>
-  </body>
+<body>
+    <header>
+        <h1>ColorLab - Prof Rafael Alves</h1>
+    </header>
+    <main>
+        <aside class="sidebar">
+            <div class="sidebar-block">
+                <h3>Arquivo</h3>
+                <button id="upload-btn">Upload</button>
+                <button>Baixar</button>
+                <button>Resetar</button>
+                <button>Voltar</button>
+                <button>Avançar</button>
+                <button>Cortar</button>
+                <button>Borracha Mágica</button>
+            </div>
+            <div class="sidebar-block">
+                <h3>Ajustes Básicos</h3>
+                <label for="brilho">Brilho</label>
+                <input type="range" id="brilho" name="brilho">
+                <label for="contraste">Contraste</label>
+                <input type="range" id="contraste" name="contraste">
+                <label for="realces">Realces</label>
+                <input type="range" id="realces" name="realces">
+                <label for="afina">Afina</label>
+                <input type="range" id="afina" name="afina">
+                <label for="escala-cinza">Escala de Cinza</label>
+                <input type="range" id="escala-cinza" name="escala-cinza">
+                <label for="sepia">Sépia</label>
+                <input type="range" id="sepia" name="sepia">
+                <label for="matiz">Matiz</label>
+                <input type="range" id="matiz" name="matiz">
+                <label for="vermelho">Vermelho</label>
+                <input type="range" id="vermelho" name="vermelho">
+                <label for="verde">Verde</label>
+                <input type="range" id="verde" name="verde">
+                <label for="azul">Azul</label>
+                <input type="range" id="azul" name="azul">
+            </div>
+            <div class="sidebar-block">
+                <h3>Curva de Saturação</h3>
+            </div>
+            <div class="sidebar-block">
+                <h3>Marca d'água</h3>
+            </div>
+            <div class="sidebar-block">
+                <h3>Edição com IA</h3>
+                <textarea placeholder="Ex: adicione um visual vintage, torne o ceu mais dramático..."></textarea>
+                <button>Gerador de Prompt</button>
+                <button>Upscale com IA</button>
+                <button>Foto Realista</button>
+                <button>Animar com VEO 2</button>
+                <button>Colorir</button>
+                <button>Aplicar</button>
+            </div>
+            <div class="sidebar-block">
+                <h3>Estilos de Desenho</h3>
+                <button>Bobbie Goods</button>
+                <button>Caricatura</button>
+            </div>
+        </aside>
+        <section class="main-content">
+            <div class="upload-area">
+                <p>Upload an image to start editing</p>
+                <p>Use the controls on the left panel.</p>
+            </div>
+            <canvas id="canvas"></canvas>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
 </html>
